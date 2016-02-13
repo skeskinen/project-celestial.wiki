@@ -1,4 +1,4 @@
-## Welcome to the project-celestial wiki!
+## Welcome to the Project Celestial wiki!
 
 Here you can find descriptions for most of the game mechanics that are "decided".
 Since it's still early in the project it's likely that everything will change.
